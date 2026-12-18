@@ -37,7 +37,7 @@ st.markdown(
     """,
     unsafe_allow_html=True,
 )
-DATA_FILE = Path(__file__).resolve().parent.parent / "Dataset" / "Cleaned_Sales.csv"
+DATA_FILE = Path(__file__).resolve().parent / "Cleaned_Sales.csv"
 @st.cache_data
 def load_data(file_path):
     data = pd.read_csv(file_path, parse_dates=["order_date", "ship_date"])
