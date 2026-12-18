@@ -70,7 +70,7 @@ def style_chart(fig, title, height=380):
     )
     return fig
 def show_chart(fig):
-    st.plotly_chart(fig, theme=None)
+        st.plotly_chart(fig, use_container_width=True, theme=None)
 st.sidebar.title("Filters")
 # 1) Region
 region_list = sorted(df["region"].unique())
