@@ -64,7 +64,7 @@ def style_chart(fig, title, height=380):
     fig.update_layout(
         title=dict(text=title, font=dict(size=17, color="#1f4e79")),
         template="plotly_white",
-        height=height,
+        height=height, autosize=True,
         margin=dict(l=10, r=10, t=55, b=10),
         legend_title_text="",
     )
